@@ -261,9 +261,11 @@ UPDATE usuarios SET perfil = 'admin' WHERE email = 'seu@email.com';
 - [ ] Relatórios e gráficos no painel
 - [ ] Backup automático do banco
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
-**Reici Pandini** — Curso Técnico em Desenvolvimento de Sistemas, **SENAI SC · Videira**.
+**Reici Pandini** - [reiciipandinii](https://github.com/reicipandini)
+**Mateus Suzin** -[MateusPertile](https://github.com/mateussuzinpertile-lgtm)
+
 
 <!-- Adicione aqui os colegas da equipe, se houver:
 - **Nome Sobrenome** — [@usuario](https://github.com/usuario)
@@ -279,7 +281,6 @@ Projeto acadêmico desenvolvido no SENAI. Defina a licença antes de abrir o có
 
 Feito com ☕, PHP e muita estrada. 🐄🚚
 
-<img src="docs/img/logo-senai.png" alt="SENAI" height="42"/>
 
 </div>
 
