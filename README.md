@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="docs/img/banner.svg" alt="GTA TECH — Guia de Trânsito Animal digital" width="100%"/>
 
 <br/>
 
@@ -60,11 +59,6 @@ O **GTA TECH** (nascido como *Notas SENAI*) digitaliza esse fluxo inteiro:
 | 📱 | **App no celular (PWA)** | Instala na tela inicial, abre em tela cheia e mostra uma página amigável quando está sem internet. |
 | 🐄 | **Pesagem e abate** | Estrutura no banco para pesagem de lotes (peso médio automático) e controle de abate em frigorífico. |
 
-## 🖼️ Tela de login
-
-<div align="center">
-  <img src="docs/img/login.png" alt="Tela de login do GTA TECH" width="100%"/>
-</div>
 
 ## 🧠 Como funciona
 
