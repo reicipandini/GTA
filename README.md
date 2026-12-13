@@ -18,7 +18,7 @@
 
 [Sobre](#-sobre-o-projeto) •
 [Funcionalidades](#-funcionalidades) •
-[Telas](#-telas) •
+[Login](#-tela-de-login) •
 [Como funciona](#-como-funciona) •
 [Instalação](#-instalação) •
 [Segurança](#-segurança) •
@@ -60,20 +60,11 @@ O **GTA TECH** (nascido como *Notas SENAI*) digitaliza esse fluxo inteiro:
 | 📱 | **App no celular (PWA)** | Instala na tela inicial, abre em tela cheia e mostra uma página amigável quando está sem internet. |
 | 🐄 | **Pesagem e abate** | Estrutura no banco para pesagem de lotes (peso médio automático) e controle de abate em frigorífico. |
 
-## 🖼️ Telas
+## 🖼️ Tela de login
 
-> 📸 **Troque os arquivos de `docs/img/` por prints reais do sistema** (mesmo nome, 1280×720) e esta seção se atualiza sozinha.
-
-<table>
-  <tr>
-    <td align="center"><b>Login</b><br/><img src="docs/img/login.png" alt="Tela de login" width="100%"/></td>
-    <td align="center"><b>Painel</b><br/><img src="docs/img/dashboard.png" alt="Painel do sistema" width="100%"/></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Emissão de nota</b><br/><img src="docs/img/nota.png" alt="Formulário de emissão de nota" width="100%"/></td>
-    <td align="center"><b>PDF da nota</b><br/><img src="docs/img/pdf.png" alt="PDF gerado da nota" width="100%"/></td>
-  </tr>
-</table>
+<div align="center">
+  <img src="docs/img/login.png" alt="Tela de login do GTA TECH" width="100%"/>
+</div>
 
 ## 🧠 Como funciona
 
@@ -295,5 +286,7 @@ Projeto acadêmico desenvolvido no SENAI. Defina a licença antes de abrir o có
 Feito com ☕, PHP e muita estrada. 🐄🚚
 
 <img src="docs/img/logo-senai.png" alt="SENAI" height="42"/>
+
+</div>
 
 </div>
